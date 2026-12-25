@@ -29,5 +29,11 @@
   },
   "devDependencies": {
     "@builder.io/partytown": "^0.10.3"
+  },
+  "pnpm": {
+    "overrides": {
+      "svgo>css-what": "8.1.0",
+      "svgo>css-select": "7.0.0"
+    }
   }
 }
